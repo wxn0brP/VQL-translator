@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.6](https://github.com/wxn0brP/VQL-translator/compare/v0.0.5...v0.0.6) (2026-11-29)
+
+
+### Features
+
+* improve ([01e6361](https://github.com/wxn0brP/VQL-translator/commit/01e636170113c66da26f94d27d2c3a7c75757501))
+
 ### [0.0.5](https://github.com/wxn0brP/VQL-translator/compare/v0.0.4...v0.0.5) (2026-10-28)
 
 
